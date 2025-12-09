@@ -8,20 +8,27 @@
 //     key concepts: Math object, eventListeners, innerText
 
 
-
     
 
-    const div = document.querySelector('.card');
+        document.querySelector('.btn').addEventListener('click', function(e) {
+            // console.log(e.target); // testing
+            
+            const button = e.target;
 
-    console.log(div);
 
-    const button = document.querySelector('.btn');
-    console.log(button);
+            const quotes = ['Hello', 'Hi', 'Keyfe Halek'];
+            const quoters = ['Anwar', 'Hassen', 'Seid'];
 
-    button.addEventListener('click', function(){
-        div.firstElementChild.innerText = 'Hello';
-        div.lastElementChild.innerText = 'Albert';
-        // document.querySelector('.card')
-        // console.log(div.firstElementChild.innerText);
-        // console.log(div.lastChild.innerText);
-    });
+            function getRandomInt(min, max) {
+  min = Math.ceil(min);
+  max = Math.floor(max);
+  return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
+            const card = button.parentElement;
+            const randomInt = getRandomInt(0, 2);
+            document.querySelector('.card__quote').innerText = quotes[randomInt];
+            document.querySelector('.card__quoter').innerText = quoters[randomInt];
+
+
+        });
