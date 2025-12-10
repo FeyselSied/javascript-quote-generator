@@ -14,6 +14,7 @@ body {
     align-items: center;
     flex-direction: column;
     background-color: lightgrey;
+
     
 }
 
@@ -58,11 +59,12 @@ h1 {
     flex-direction: column;
     text-align: center;
     align-items: center;
+    box-shadow: 0 0 10px;
 }
 
 .card__quote {
-    color: darkgrey;
     line-height: 1.5;
+    
 
 }
 
